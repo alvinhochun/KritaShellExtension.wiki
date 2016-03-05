@@ -1,0 +1,2 @@
+- KritaThumbnailProvider: `{C6806289-D605-4AFE-A778-BC584303DB9A}`
+- KritaPropertyHandler: `{C8E5509D-6F68-480C-8A41-DB64AECE94C6}`
