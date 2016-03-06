@@ -17,9 +17,9 @@ What properties can we present to the user?
 | Working Time         |                    | PC               |              |                  |
 
 Legends:
-O: Working, implemented
-P: Possible, but not implemented / needs discussion
-PC: (Only for property handler) Possible but needs custom property, won't be considered any time soon
-PW: Possible and proved doable locally
-*: Color Depth property shows total bits per pixel, not per channel like in Krita
-\#: Explorer automatically use the Thumbnail Provider for the preview when there isn't a Preview Provider, and it works
+- O: Working, implemented
+- P: Possible, but not implemented / needs discussion
+- PC: (Only for property handler) Possible but needs custom property, won't be considered any time soon
+- PW: Possible and proved doable locally
+- *: Color Depth property shows total bits per pixel, not per channel like in Krita
+- \#: Explorer automatically use the Thumbnail Provider for the preview when there isn't a Preview Provider, and it works
