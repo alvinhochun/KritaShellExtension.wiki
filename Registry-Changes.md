@@ -20,7 +20,9 @@ https://msdn.microsoft.com/en-us/library/windows/desktop/cc144118(v=vs.85).aspx#
 
 The MSDN docs says to set the `TypeOverlay` value under the `.<ext>` key, but if the `PerceivedType` is set to `Image`, the `TypeOverlay` set under `HKCR\SystemFileAssociations\image` (which is an empty value) will override the one set under `.<ext>`. Setting `TypeOverlay` under `ProgId`, however, seems to override the one set by the perceived type.
 
-In the future if custom icon handlers are implemented, we could possibly set it to `%1` and see if it works.
+~~In the future if custom icon handlers are implemented, we could possibly set it to `%1` and see if it works.~~ **Doesn't work.**
+
+Probably should just use the Krita application icon. Since we can't leave it to default (SystemFileAssociations overrides default), we'll need to specify the Krita.exe.
 
 #Resulting Registry Changes#
 Full registry changes I made to enable properties display in Windows Explorer:
