@@ -37,5 +37,6 @@ Full registry changes I made to enable properties display in Windows Explorer:
 	[HKEY_CLASSES_ROOT\Krita.Document]
 	"PreviewDetails"="prop:System.DateModified;System.Size;System.DateCreated;*System.Image.Dimensions;*System.OfflineAvailability;*System.OfflineStatus;*System.SharedWith"
 	"InfoTip"="prop:System.ItemTypeText;System.Image.Dimensions;*System.Size;System.DateModified"
-	"FullDetails"="prop:System.Image.Dimensions;System.Image.HorizontalSize;System.Image.VerticalSize;System.Image.HorizontalResolution;System.Image.VerticalResolution;System.Image.BitDepth;System.PropGroup.FileSystem;System.ItemNameDisplay;System.ItemTypeText;System.ItemFolderPathDisplay;System.Size;System.DateCreated;System.DateModified;System.FileAttributes;*System.OfflineAvailability;*System.OfflineStatus;*System.SharedWith;*System.FileOwner;*System.ComputerName"
-	"TypeOverlay"="C:\\Windows\\Installer\\{AF6A4BDD-B912-42DD-972B-986DA81A429A}\\kra_filetype.ico,0"
+	"FullDetails"="prop:System.Image.Dimensions;System.Image.HorizontalSize;System.Image.VerticalSize;System.Image.HorizontalResolution;System.Image.VerticalResolution;System.PropGroup.FileSystem;System.ItemNameDisplay;System.ItemTypeText;System.ItemFolderPathDisplay;System.Size;System.DateCreated;System.DateModified;System.FileAttributes;*System.OfflineAvailability;*System.OfflineStatus;*System.SharedWith;*System.FileOwner;*System.ComputerName"
+	"TypeOverlay"="\"C:\\Program Files\\Krita (x64)\\bin\\krita.exe\",0"
+
