@@ -1,0 +1,1 @@
+Spec: https://www.freedesktop.org/wiki/Specifications/OpenRaster/
